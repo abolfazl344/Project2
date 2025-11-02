@@ -1,0 +1,54 @@
+x = False
+y = " "
+z = 3
+p = 280
+q = True
+r = 648
+s = 50.20
+t = ""
+u = 15
+v = 67
+
+print(z < y and z < x)
+print(t < q and z < x)
+print(x < s and z < x)
+print(v < u and z < x)
+print(r < p and z < x)
+print(p < z and z < x)
+print(z < t and z < x)
+print(r < x and z < x)
+print(u < u and z < x)
+print(s < p and z < x)
+
+print(z > y or z < x)
+print(t > q or z < x)
+print(x > s or z < x)
+print(v > u or z < x)
+print(r > p or z < x)
+print(p > z or z < x)
+print(z > t or z < x)
+print(r > x or z < x)
+print(u > u or z < x)
+print(s > p or z < x)
+
+print(not z)
+print(not y)
+print(not x)
+print(not v)
+print(not r)
+print(not u)
+print(not s)
+print(not p)
+print(not r)
+print(not z)
+
+print(type(z))
+print(type(y))
+print(type(x))
+print(type(v))
+print(type(r))
+print(type(u))
+print(type(s))
+print(type(p))
+print(type(r))
+print(type(z))
